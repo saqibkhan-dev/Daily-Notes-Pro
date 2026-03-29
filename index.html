@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Daily Notes Pro</title>
+  <link rel="icon" type="image/png" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>📝 Daily Notes Pro</h1>
+
+  <div class="top-bar">
+    <input type="text" id="search" placeholder="🔍 Search..." onkeyup="searchNotes()">
+  </div>
+
+  <div class="form">
+    <input type="text" id="title" placeholder="Title">
+    <textarea id="desc" placeholder="Description"></textarea>
+
+    <!-- 🎨 Color + File SAME LINE -->
+ <div class="row">
+  <!-- Rainbow color -->
+  <div class="color-container">
+    <input type="color" id="colorInput">
+    <button type="button" id="colorBtn">Choose Color</button>
+  </div>
+
+  <!-- File input -->
+  <div class="file-container">
+    <input type="file" id="image">
+  </div>
+
+  <!-- Date input -->
+  <div class="date-container">
+    <input type="date" id="date">
+  </div>
+</div>
+
+    <!-- 🔘 Buttons SAME STYLE -->
+    <div class="buttons">
+      <button onclick="addNote()">Save</button>
+      <button onclick="quickNote()">Quick</button>
+      <button onclick="clearAll()">Clear</button>
+    </div>
+  </div>
+
+  <div id="notes" class="grid"></div>
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content" id="modalContent"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
